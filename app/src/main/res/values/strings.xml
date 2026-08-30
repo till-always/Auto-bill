@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">自动记账</string>
+    <string name="notify_listener_label">自动记账·交易通知监听</string>
+    <string name="a11y_label">自动记账·支付识别</string>
+    <string name="a11y_desc">仅在微信/支付宝内读取支付成功页与账单页的金额、支付方式、商户名称，用于自动记账与账户归属识别。本应用无网络权限，数据不会离开手机。</string>
+</resources>

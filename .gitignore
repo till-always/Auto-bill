@@ -1,0 +1,20 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+# 个人签名密钥库与签名配置，切勿提交到公开仓库
+autobook.keystore
+keystore.properties
+*.jks
+*.keystore
+# 构建产物 APK
+/apk
+
+# Kotlin 编译器本地日志
+.kotlin/
